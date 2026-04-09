@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+fleet_ops_demo.db
